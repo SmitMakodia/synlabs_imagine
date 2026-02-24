@@ -1,0 +1,45 @@
+# requirements.txt
+# ─────────────────────────────────────────────────────────────────────────
+# Core — required for all features
+# ─────────────────────────────────────────────────────────────────────────
+
+# Local vector embeddings (L3 semantic memory, zero API cost)
+sentence-transformers>=2.7.0
+
+# FAISS for fast vector similarity search
+# CPU version — swap to faiss-gpu for GPU acceleration
+faiss-cpu>=1.8.0
+
+# ─────────────────────────────────────────────────────────────────────────
+# LLM Providers — install at least one
+# ─────────────────────────────────────────────────────────────────────────
+
+# Anthropic Claude (recommended — best code generation quality)
+anthropic>=0.30.0
+
+# OpenAI GPT / Kimi (OpenAI-compatible)
+openai>=1.35.0
+
+# ─────────────────────────────────────────────────────────────────────────
+# Optional — enhanced features
+# ─────────────────────────────────────────────────────────────────────────
+
+# Better token counting (replaces the ~1 token per 4 chars heuristic)
+tiktoken>=0.7.0
+
+# Voyage embeddings (best-in-class for code semantic search)
+# Use with provider="voyage" in EmbeddingProvider
+voyageai>=0.2.3
+
+# ─────────────────────────────────────────────────────────────────────────
+# Standard library only — no additional install needed for:
+# - sqlite3 (persistence)
+# - ast (Python code parsing)
+# - difflib (unified diffs)
+# - hashlib (MD5 change detection)
+# - re (regex intent extraction)
+# - json (serialization)
+# - pathlib (file system)
+# - dataclasses (models)
+# - uuid (ID generation)
+# ─────────────────────────────────────────────────────────────────────────
